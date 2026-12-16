@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <circle cx="400" cy="250" r="56" fill="#F1E7D8"/>
+  <!-- thank-you card -->
+  <g transform="rotate(-10 130 190)">
+    <rect x="54" y="120" width="160" height="120" rx="8" fill="#F1E7D8" stroke="#8A6444" stroke-width="3"/>
+    <path d="M78 150h110M78 170h84" stroke="#B98A5E" stroke-width="6" stroke-linecap="round"/>
+    <path d="M134 218c-14-9-18-20-10-25 5-3 10 0 10 4 0-4 5-7 10-4 8 5 4 16-10 25z" fill="#B7CB92" stroke="#364C39" stroke-width="2"/>
+  </g>
+  <!-- phone -->
+  <rect x="228" y="36" width="150" height="256" rx="24" fill="#364C39"/>
+  <rect x="240" y="58" width="126" height="212" rx="12" fill="#FBFAF6"/>
+  <rect x="282" y="44" width="42" height="6" rx="3" fill="#5D6B59"/>
+  <!-- chat bubbles inside -->
+  <path d="M252 82h86a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8h-74l-12 10v-10a8 8 0 0 1-8-8V90a8 8 0 0 1 8-8z" fill="#E8EFD9"/>
+  <path d="M262 98h66M262 112h48" stroke="#7E9A6A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M354 150h-80a8 8 0 0 0-8 8v34a8 8 0 0 0 8 8h68l12 10v-10a8 8 0 0 0 8-8v-34a8 8 0 0 0-8-8z" fill="#364C39"/>
+  <path d="M282 168h58M282 182h40" stroke="#B7CB92" stroke-width="5" stroke-linecap="round"/>
+  <path d="M264 226h40a8 8 0 0 1 8 8v8a8 8 0 0 1-8 8h-40a8 8 0 0 1-8-8v-8a8 8 0 0 1 8-8z" fill="#F3E3BF"/>
+  <circle cx="272" cy="238" r="3" fill="#9A7125"/><circle cx="284" cy="238" r="3" fill="#9A7125"/><circle cx="296" cy="238" r="3" fill="#9A7125"/>
+  <!-- sparkles -->
+  <path d="M410 70l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#FBFAF6" stroke="#364C39" stroke-width="2"/>
+  <path d="M96 66l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#B98A5E"/>
+</svg>

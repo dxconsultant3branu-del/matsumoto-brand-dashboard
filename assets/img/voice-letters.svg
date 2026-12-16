@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <circle cx="86" cy="80" r="46" fill="#F1E7D8"/>
+  <!-- envelope -->
+  <g transform="rotate(-8 170 190)">
+    <rect x="70" y="130" width="200" height="130" rx="8" fill="#FBFAF6" stroke="#364C39" stroke-width="3"/>
+    <path d="M70 136l100 70 100-70" fill="none" stroke="#364C39" stroke-width="3"/>
+    <circle cx="170" cy="204" r="16" fill="#B98A5E"/>
+    <path d="M170 212c-10-6-12-14-6-17 3-2 6 0 6 3 0-3 3-5 6-3 6 3 4 11-6 17z" fill="#FBFAF6"/>
+  </g>
+  <!-- postcard -->
+  <g transform="rotate(7 330 170)">
+    <rect x="240" y="96" width="190" height="130" rx="8" fill="#FFFFFF" stroke="#364C39" stroke-width="3"/>
+    <path d="M262 128h90M262 148h110M262 168h80M262 188h100" stroke="#B7CB92" stroke-width="6" stroke-linecap="round"/>
+    <rect x="384" y="112" width="30" height="36" rx="3" fill="#F3E3BF" stroke="#B98A5E" stroke-width="2"/>
+  </g>
+  <!-- speech bubbles -->
+  <path d="M300 32h120a16 16 0 0 1 16 16v34a16 16 0 0 1-16 16h-70l-22 18 4-18h-32a16 16 0 0 1-16-16V48a16 16 0 0 1 16-16z" fill="#364C39"/>
+  <path d="M320 56l4.5 9 10 1.5-7.2 7 1.7 10-9-4.7-9 4.7 1.7-10-7.2-7 10-1.5zM358 56l4.5 9 10 1.5-7.2 7 1.7 10-9-4.7-9 4.7 1.7-10-7.2-7 10-1.5zM396 56l4.5 9 10 1.5-7.2 7 1.7 10-9-4.7-9 4.7 1.7-10-7.2-7 10-1.5z" fill="#F3E3BF"/>
+  <path d="M136 40h80a14 14 0 0 1 14 14v22a14 14 0 0 1-14 14h-52l-18 14 3-14h-13a14 14 0 0 1-14-14V54a14 14 0 0 1 14-14z" fill="#FBFAF6" stroke="#364C39" stroke-width="3"/>
+  <path d="M150 62h52M150 74h36" stroke="#7E9A6A" stroke-width="5" stroke-linecap="round"/>
+  <!-- leaves -->
+  <path d="M420 270c-10-30 10-50 36-54-2 30-14 50-36 54z" fill="#7E9A6A"/>
+  <path d="M420 270c14-18 24-30 34-50" stroke="#364C39" stroke-width="2" fill="none"/>
+</svg>

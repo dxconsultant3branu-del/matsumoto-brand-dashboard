@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+  <circle cx="512" cy="108" r="54" fill="#F3E3BF"/>
+  <circle cx="512" cy="108" r="36" fill="#F7EBCF"/>
+  <path d="M0 400c120-30 250-34 360-20s200 8 280-14v154H0z" fill="#CFDDB5"/>
+  <path d="M0 436c140-20 300-18 420-6s160 6 220-6v96H0z" fill="#B7CB92"/>
+  <!-- tree -->
+  <rect x="78" y="300" width="14" height="110" rx="6" fill="#8A6444"/>
+  <circle cx="85" cy="270" r="52" fill="#7E9A6A"/>
+  <circle cx="58" cy="300" r="34" fill="#93AE7C"/>
+  <circle cx="112" cy="298" r="36" fill="#6F8C5E"/>
+  <!-- house shadow -->
+  <ellipse cx="336" cy="420" rx="190" ry="14" fill="#9FB884" opacity=".6"/>
+  <!-- house body -->
+  <rect x="176" y="228" width="320" height="190" fill="#DCD2BC"/>
+  <rect x="176" y="228" width="182" height="190" fill="#FBFAF6"/>
+  <path d="M358 228h138v190H358z" fill="#D6CCB4"/>
+  <path d="M358 228v190" stroke="#C9BEA4" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- roof -->
+  <path d="M150 236 336 120l186 116z" fill="#364C39"/>
+  <path d="M150 236 336 120l20 12-180 112z" fill="#46604A"/>
+  <rect x="402" y="132" width="28" height="56" fill="#5A4636"/>
+  <rect x="398" y="126" width="36" height="10" rx="3" fill="#4A3A2D"/>
+  <!-- windows -->
+  <g fill="#BFD2DA" stroke="#5A4636" stroke-width="5">
+    <rect x="206" y="262" width="66" height="56" rx="4"/>
+    <rect x="392" y="262" width="66" height="56" rx="4"/>
+  </g>
+  <path d="M239 262v56M206 290h66M425 262v56M392 290h66" stroke="#5A4636" stroke-width="3"/>
+  <path d="M212 268l18 0-18 18z" fill="#E6EFF2"/>
+  <!-- door -->
+  <rect x="300" y="300" width="64" height="118" rx="6" fill="#B98A5E"/>
+  <rect x="300" y="300" width="64" height="118" rx="6" fill="none" stroke="#8A6444" stroke-width="4"/>
+  <circle cx="350" cy="362" r="4" fill="#F3E3BF"/>
+  <rect x="290" y="412" width="84" height="10" rx="3" fill="#A79C86"/>
+  <!-- scaffolding (right side) -->
+  <g stroke="#B98A5E" stroke-width="6" stroke-linecap="round">
+    <path d="M482 196v226M540 196v226"/>
+    <path d="M476 262h70M476 334h70"/>
+  </g>
+  <path d="M484 262l54 70M538 262l-54 70" stroke="#D2AE84" stroke-width="3"/>
+  <rect x="470" y="252" width="82" height="12" rx="3" fill="#8A6444"/>
+  <rect x="470" y="324" width="82" height="12" rx="3" fill="#8A6444"/>
+  <!-- paint roller on the wall -->
+  <g transform="translate(36 96) rotate(-12 372 210)">
+    <rect x="336" y="196" width="64" height="22" rx="10" fill="#FBFAF6" stroke="#364C39" stroke-width="4"/>
+    <path d="M368 218v20h-18v54" fill="none" stroke="#364C39" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="342" y="288" width="16" height="34" rx="6" fill="#B98A5E"/>
+  </g>
+  <!-- bucket -->
+  <path d="M516 384h44l-6 38h-32z" fill="#FBFAF6" stroke="#364C39" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M520 394h36" stroke="#B7CB92" stroke-width="6"/>
+  <path d="M518 384c0-18 40-18 40 0" fill="none" stroke="#364C39" stroke-width="3"/>
+  <!-- birds -->
+  <path d="M120 120q10-10 20 0q10-10 20 0M176 92q7-7 14 0q7-7 14 0" fill="none" stroke="#5D6B59" stroke-width="3" stroke-linecap="round"/>
+  <!-- sparkle near fresh wall -->
+  <path d="M262 206l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#F3E3BF"/>
+</svg>

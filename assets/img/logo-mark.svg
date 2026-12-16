@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" role="img" aria-label="Reform M MATSUMOTO">
+  <path d="M14 58 206 12V450L14 402Z" fill="#69B13D"/>
+  <path d="M206 12 298 22 384 104 424 30 528 42V400L468 404V124L414 422 356 428 298 92V444L206 450Z" fill="#EF7E2D"/>
+  <path d="M206 12V450" stroke="#5DA233" stroke-width="3"/>
+  <g fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="74">
+    <text x="30" y="208">Re</text>
+    <text x="30" y="290" textLength="166" lengthAdjust="spacingAndGlyphs">form</text>
+  </g>
+  <text x="12" y="548" fill="#333333" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="74" textLength="516" lengthAdjust="spacingAndGlyphs">MATSUMOTO</text>
+</svg>

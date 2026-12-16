@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <circle cx="390" cy="70" r="40" fill="#E8EFD9"/>
+  <!-- blueprint -->
+  <g transform="rotate(-6 150 150)">
+    <rect x="52" y="60" width="200" height="150" rx="8" fill="#E8EFD9" stroke="#364C39" stroke-width="3"/>
+    <path d="M80 180v-62l46-36 46 36v62z" fill="none" stroke="#364C39" stroke-width="3"/>
+    <path d="M110 180v-34h32v34M196 92h36M196 108h28M196 124h36" stroke="#364C39" stroke-width="3" fill="none"/>
+    <path d="M70 196h168" stroke="#7E9A6A" stroke-width="2" stroke-dasharray="4 5"/>
+  </g>
+  <!-- toolbox -->
+  <ellipse cx="300" cy="272" rx="140" ry="12" fill="#D8C4A6"/>
+  <path d="M250 150v-22a12 12 0 0 1 12-12h76a12 12 0 0 1 12 12v22" fill="none" stroke="#364C39" stroke-width="8"/>
+  <rect x="180" y="150" width="240" height="118" rx="12" fill="#364C39"/>
+  <rect x="180" y="150" width="240" height="34" rx="12" fill="#46604A"/>
+  <rect x="284" y="176" width="32" height="18" rx="4" fill="#B7CB92"/>
+  <!-- tape measure -->
+  <circle cx="114" cy="248" r="34" fill="#B7CB92" stroke="#364C39" stroke-width="4"/>
+  <circle cx="114" cy="248" r="10" fill="#364C39"/>
+  <path d="M146 262h70v12h-70z" fill="#F3E3BF" stroke="#8A6444" stroke-width="2"/>
+  <path d="M156 262v6M166 262v4M176 262v6M186 262v4M196 262v6M206 262v4" stroke="#8A6444" stroke-width="2"/>
+  <!-- hammer -->
+  <g transform="rotate(28 380 120)">
+    <rect x="372" y="70" width="14" height="110" rx="6" fill="#B98A5E"/>
+    <rect x="348" y="58" width="62" height="22" rx="5" fill="#5D6B59"/>
+  </g>
+  <!-- pencil -->
+  <g transform="rotate(-36 430 230)">
+    <rect x="392" y="222" width="80" height="14" rx="3" fill="#E2C49E"/>
+    <path d="M472 222l18 7-18 7z" fill="#5A4636"/>
+  </g>
+</svg>

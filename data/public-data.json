@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "1.1.0",
+  "mode": "production",
+  "generatedAt": "2026-12-10T11:56:09.777Z",
+  "latestMonth": "2026-12",
+  "reviewSnapshot": {
+    "asOf": "2026-12-10",
+    "totalCount": 19,
+    "averageRating": 5
+  },
+  "monthly": [
+    {
+      "month": "2026-02",
+      "consultations": 1,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 1,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 0,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-03",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 0,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-04",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 0,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-05",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 2,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-06",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 1,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-07",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 0,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-08",
+      "consultations": 2,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 2,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 1,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-09",
+      "consultations": 1,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 1,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 0,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-10",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 1,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-11",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 1,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    },
+    {
+      "month": "2026-12",
+      "consultations": 0,
+      "reviewSeen": 0,
+      "reviewNotSeen": 0,
+      "reviewUnknown": 0,
+      "referralConsultations": 0,
+      "repeatConsultations": 0,
+      "newReviews": 1,
+      "decisiveConfirmed": 0,
+      "decisiveYes": 0
+    }
+  ],
+  "voiceSample": {
+    "isCompletePopulation": true,
+    "items": [
+      {
+        "id": "GR-20261126-645ebb81",
+        "publishedDate": "2026-11-26",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "営業・ご提案",
+        "tags": [
+          "施工品質",
+          "職人の対応",
+          "スピード"
+        ],
+        "rating": 5,
+        "title": "築22年になり、外壁やコーキングの剥がれ、ベランダの雨漏り…",
+        "body": "築22年になり、外壁やコーキングの剥がれ、ベランダの雨漏りが深刻化したため数社で相見積もりをとりました。他社では不安をあおり高額な施工を勧める担当者もいましたが、こちらは要望に寄り添った見積もりを作ってくださり、対応の迅速さや実直なお人柄に惹かれて依頼を決めました。\n色決めの際もシミュレーション画像を快く作成してくださり、着工後は作業写真付きのLINEで日々の進捗を報告していただけたので安心でした。仕上がりも大変きれいで満足していますし、門灯やポーチ灯まで塗装してくださったのは嬉しい驚きでした。作業をして下さった職人の方も明るい挨拶をして下さり、好感が持てました。\nこちらにお願いして、本当によかったです。\nありがとうございました。"
+      },
+      {
+        "id": "GR-20261010-9da818a8",
+        "publishedDate": "2026-10-10",
+        "sourceType": "Google口コミ",
+        "workType": "その他",
+        "workCategory": "営業・ご提案",
+        "tags": [
+          "丁寧な説明",
+          "誠実な対応"
+        ],
+        "rating": 5,
+        "title": "見積もりから工事期間中まで、親身に対応いただき、大変ありが…",
+        "body": "見積もりから工事期間中まで、親身に対応いただき、大変ありがたかったです。施工も画像で連絡いただき、わかりやすいのも良かったです。"
+      },
+      {
+        "id": "GR-20260610-0641929b",
+        "publishedDate": "2026-06-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "営業・ご提案",
+        "tags": [
+          "誠実な対応"
+        ],
+        "rating": 5,
+        "title": "屋根と外壁の塗装、ベランダの防水、カーポートの錆止めキャッ…",
+        "body": "屋根と外壁の塗装、ベランダの防水、カーポートの錆止めキャップ取付をお願いしました。\n屋根の釘が落ちていたのと、外壁のコーキングがとれている箇所があったので、相談させて頂きました。\n\n４社の相見積もりでしたが、施工方法が1番丁寧でした。\nコーキングは打ち増しではなく全て打ち替え、エアコンカバーも外してから外壁とエアコンカバーを塗装し、乾いてから元に戻す等。\n他の業者ではコーキングは打ち増し、エアコンカバーは外さず上から塗りますというところもありました。\n\n色の再現性もいいです。\nお願いしたそのままの色になりました！\n調色の腕もピカイチです。\n\n何かあっても誠実に対応して頂き、隠さずクリーンな会社だと思います。\n外壁塗装でお困りの方は是非、見積もりの候補に入れて頂きたい。\n比較したらリフォームの松もとさんが最後まで残ると思います。"
+      },
+      {
+        "id": "GR-20260510-d5cc0cdd",
+        "publishedDate": "2026-05-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "施工・現場",
+        "tags": [],
+        "rating": 5,
+        "title": "外壁塗装と屋上 ベランダの防水をお願いしました 色々 ご迷…",
+        "body": "外壁塗装と屋上　ベランダの防水をお願いしました　色々　ご迷惑をおかけしましたが　作業も丁寧にやっていただき　大満足です\n社長の人柄も大変よく　感謝しております\nありがとうございました"
+      },
+      {
+        "id": "GR-20260110-4e529b3f",
+        "publishedDate": "2026-01-10",
+        "sourceType": "Google口コミ",
+        "workType": "その他",
+        "workCategory": "施工・現場",
+        "tags": [
+          "施工品質"
+        ],
+        "rating": 5,
+        "title": "綺麗に工事して頂き満足しています!",
+        "body": "綺麗に工事して頂き満足しています！\nとても気に入っています！"
+      },
+      {
+        "id": "GR-20260110-4b38e414",
+        "publishedDate": "2026-01-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "営業・ご提案",
+        "tags": [
+          "施工品質"
+        ],
+        "rating": 5,
+        "title": "外壁の塗装お願いしました。",
+        "body": "外壁の塗装お願いしました。\n見積もりから施工まで親切丁寧でした\n出来上がりも、とても綺麗で満足していま"
+      },
+      {
+        "id": "GR-20260110-8972f26d",
+        "publishedDate": "2026-01-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "営業・ご提案",
+        "tags": [
+          "施工品質"
+        ],
+        "rating": 5,
+        "title": "外装の塗り替え工事をお願いしました。",
+        "body": "外装の塗り替え工事をお願いしました。見積り、施工も親切丁寧。外装も想像していた以上に素敵な仕上がりになっていて大満足です♪ありがとうございました。"
+      },
+      {
+        "id": "GR-20251210-beaa7315",
+        "publishedDate": "2025-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "その他",
+        "workCategory": "営業・ご提案",
+        "tags": [],
+        "rating": 5,
+        "title": "営業担当から作業者まで皆さんの対応、仕事ぶりが良く、ありが…",
+        "body": "営業担当から作業者まで皆さんの対応、仕事ぶりが良く、ありがとうです。"
+      },
+      {
+        "id": "GR-20251210-8f216d2c",
+        "publishedDate": "2025-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "その他",
+        "workCategory": "営業・ご提案",
+        "tags": [
+          "丁寧な説明"
+        ],
+        "rating": 5,
+        "title": "商談〜契約〜施工迄、全ての担当者が丁寧な説明と丁寧な仕事を…",
+        "body": "商談〜契約〜施工迄、全ての担当者が丁寧な説明と丁寧な仕事をして頂き感謝しか有りませでした。"
+      },
+      {
+        "id": "GR-20251210-a99a2e90",
+        "publishedDate": "2025-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "施工・現場",
+        "tags": [
+          "施工品質"
+        ],
+        "rating": 5,
+        "title": "屋根、外壁塗り替えとベランダ防水工事を施工していただきまし…",
+        "body": "屋根、外壁塗り替えとベランダ防水工事を施工していただきました！綺麗に仕上げていただき大変満足しております！ありがとうございました♪"
+      },
+      {
+        "id": "GR-20241210-8b6f3e89",
+        "publishedDate": "2024-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "施工・現場",
+        "tags": [],
+        "rating": 5,
+        "title": "外壁、屋根の塗り替えと、ベランダの防水工事をお願いしました。",
+        "body": "外壁、屋根の塗り替えと、ベランダの防水工事をお願いしました。\n一部を多彩塗装にして頂き、希望通りに仕上げて頂きました。\nとても丁寧な対応で感謝しています。"
+      },
+      {
+        "id": "GR-20231210-fbe63d0d",
+        "publishedDate": "2023-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "その他",
+        "workCategory": "その他",
+        "tags": [],
+        "rating": 5,
+        "title": "全て完璧でした",
+        "body": "全て完璧でした"
+      },
+      {
+        "id": "GR-20221210-3b9fef59",
+        "publishedDate": "2022-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "その他",
+        "workCategory": "施工・現場",
+        "tags": [
+          "施工品質",
+          "職人の対応"
+        ],
+        "rating": 5,
+        "title": "仕事が丁寧で、大変満足な仕上がりになりました。",
+        "body": "仕事が丁寧で、大変満足な仕上がりになりました。職人さんもとても親切で良かったです。"
+      },
+      {
+        "id": "GR-20221210-bcdc5724",
+        "publishedDate": "2022-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "その他",
+        "tags": [
+          "施工品質",
+          "誠実な対応"
+        ],
+        "rating": 5,
+        "title": "外壁塗装、屋根塗装、ベランダ防水をお願いしました。",
+        "body": "外壁塗装、屋根塗装、ベランダ防水をお願いしました。\n屋根の修繕も丁寧に対応していただきとても綺麗に仕上がっています。\nベランダも見違えるほどにピカピカになりました。\n細かな相談にも親身にのっていただき、今回リフォームの松もとさんにお願いして正解でした。"
+      },
+      {
+        "id": "GR-20221210-b4d2c455",
+        "publishedDate": "2022-12-10",
+        "sourceType": "Google口コミ",
+        "workType": "外壁塗装",
+        "workCategory": "その他",
+        "tags": [],
+        "rating": 5,
+        "title": "初め大手企業で外壁塗装をお願いしようとしていましたが、あま…",
+        "body": "初め大手企業で外壁塗装をお願いしようとしていましたが、あまりにも値段が高く、対応が悪いので悩んでいました。\nしかし、リフォーム松本にご相談したところ、お手頃でスムーズに段取りしてくれ、もちろん外壁修理もとても満足に修理してくれました。\nとても感謝しています。"
+      }
+    ]
+  },
+  "action": {
+    "reviewUrl": null,
+    "message": "このたびはリフォームの松もとにご依頼いただき、ありがとうございました。よろしければ、工事のご感想をGoogleの口コミでお聞かせください。良かった点も気になった点も、今後の参考にさせていただきます。ご投稿は任意です。",
+    "oralExample": "今回の工事について、もしよろしければGoogleの口コミでご感想をお聞かせいただけますか。率直なご意見が、私たちの励みと改善につながります。ご無理のない範囲で大丈夫です。"
+  }
+}
