@@ -14,7 +14,7 @@ function templateCard({ title, channel, text, id }) {
       h('span', { class: 'chip chip--source' }, channel)),
     box,
     h('div', { class: 'template__foot' },
-      copyButton({ getText: () => text, target: box, statusEl: status, label: '文面をコピー' }),
+      copyButton({ getText: () => text, target: box, statusEl: status, label: '文面をコピー', trackAs: 'review_message_copy' }),
       status));
 }
 

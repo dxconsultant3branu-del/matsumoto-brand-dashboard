@@ -17,6 +17,7 @@ import { renderMyWork } from './views/mywork.js';
 import { renderVoice } from './views/voice.js';
 import { renderValue } from './views/value.js';
 import { renderAction } from './views/action.js';
+import { startAnalytics, trackPage, trackEvent } from './analytics.js';
 
 const VIEWS = { home: renderHome, 'my-work': renderMyWork, voice: renderVoice, value: renderValue, action: renderAction };
 
@@ -53,6 +54,7 @@ const ctx = {
   setPeriod(p) { state.period = p; store.set('period', p); },
   setWorkCategory(c) { state.workCategory = c; },
   setVoiceFilters(f) { state.voiceFilters = { ...f }; },
+  track: trackEvent,
 };
 
 function markNav(id) {
@@ -92,6 +94,7 @@ function render() {
     const { title, node } = view({ ...ctx, data: dataset });
     document.title = `${title}｜リフォームの松もと`;
     main.append(node);
+    trackPage(id, document.title);
   }
   if (!firstRender) {
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -129,6 +132,9 @@ async function boot() {
   if (result.warnings.length) console.info('[data] 注意', result.warnings);
   dataset = result.data;
   renderStatus(dataset, result.warnings.filter((w) => w.startsWith('お客様の声')));
+  if (startAnalytics(CONFIG.analytics.measurementId, dataset.mode)) {
+    document.getElementById('analytics-note')?.removeAttribute('hidden');
+  }
   render();
 }
 

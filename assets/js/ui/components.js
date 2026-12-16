@@ -2,6 +2,7 @@
 import { h, icon } from './dom.js';
 import { monthLabel, num, periodRangeLabel } from './format.js';
 import { PERIODS, PERIOD_KEYS, isLatestMonthVoice, toPercent } from '../data/metrics.js';
+import { trackEvent } from '../analytics.js';
 
 let uid = 0;
 export const nextId = (p = 'id') => `${p}-${++uid}`;
@@ -212,11 +213,12 @@ export async function copyText(text, fallbackTarget) {
   return 'manual';
 }
 
-export function copyButton({ getText, target, label = 'コピーする', statusEl }) {
+export function copyButton({ getText, target, label = 'コピーする', statusEl, trackAs }) {
   const text = h('span', null, label);
   const btn = h('button', { type: 'button', class: 'btn btn--copy' }, icon('copy'), text);
   btn.addEventListener('click', async () => {
     const result = await copyText(getText(), target);
+    if (trackAs) trackEvent(trackAs, { result });
     const msg = result === 'copied'
       ? 'コピーしました'
       : '文章を選択しました。長押し（または Ctrl+C）でコピーしてください';

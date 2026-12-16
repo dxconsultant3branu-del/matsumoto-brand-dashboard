@@ -16,6 +16,12 @@ export const CONFIG = Object.freeze({
     public: './data/public-data.json',
   }),
 
+  /**
+   * 閲覧数の計測（Googleアナリティクス 4 の測定ID。例：G-XXXXXXXXXX）
+   * 空のときは計測しません。本番データ（mode: production）のときだけ動きます。
+   */
+  analytics: Object.freeze({ measurementId: 'G-F6B1Y6PD2E' }),
+
   /** 対応するデータスキーマのメジャーバージョン */
   supportedSchemaMajor: 1,
 

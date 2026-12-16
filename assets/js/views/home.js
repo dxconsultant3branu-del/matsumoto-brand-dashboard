@@ -82,6 +82,7 @@ export function renderHome(ctx) {
         h('div', { class: 'feature__actions' },
           copyButton({
             label: 'この声をコピー',
+            trackAs: 'voice_copy',
             target: quote,
             statusEl: status,
             getText: () => `今月のお客様の声：「${lead.body}」（${lead.workType}／${data.mode === 'demo' ? '架空のデモ' : '社内共有'}）`,

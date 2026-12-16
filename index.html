@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#364C39">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/fonts/fonts.css">
 <link rel="stylesheet" href="./assets/css/styles.css">
@@ -49,6 +49,7 @@
     <p class="site-footer__logo"><img src="./assets/img/logo-full.svg" alt="株式会社 リフォームの松もと" width="212" height="36"></p>
     <p class="site-footer__brand">今日の仕事が、明日の信頼になる。<span class="site-footer__en" lang="en">Our work, our pride.</span></p>
     <p class="site-footer__demo">このページはデザイン確認用のデモです。表示している数値・お客様の声・評価はすべて架空であり、実際の実績や口コミではありません。</p>
+    <p class="site-footer__note" id="analytics-note" hidden>どの画面がどれくらい見られているかを数えています。だれが見たかは記録しません。</p>
     <p class="site-footer__note">松もとで働くみなさん向けのページです。URLを知っていれば社外の人も見られるため、載せるのは公開してよい集計値と、匿名化して承認を得たお客様の声だけです。</p>
   </div>
 </footer>
